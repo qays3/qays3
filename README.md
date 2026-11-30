@@ -10,9 +10,6 @@
 
 <br/><br/>
 
-<h3>Daily Activity</h3>
-
-<img src="https://raw.githubusercontent.com/qays3/qays3/output/activity.svg" width="100%" alt="Daily contribution activity graph" />
 
 <h3>Stats</h3>
 
